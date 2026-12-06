@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">PhotoVault</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_photos">Photos</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_backup">Backup</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Photos Screen -->
+    <string name="photos_search_hint">Search photos, dates, accounts…</string>
+    <string name="photos_add_media">Add photos &amp; videos</string>
+    <string name="photos_empty_title">Your PhotoVault is ready</string>
+    <string name="photos_empty_subtitle">Pick photos and videos with the zero-permission Android Photo Picker. Each original gets one verified cloud destination with SHA-256 duplicate protection.</string>
+    <string name="photos_empty_action">Select Photos &amp; Videos</string>
+    <string name="photos_selected_count">%1$d selected</string>
+    <string name="photos_backup_selected">Backup selected</string>
+    <string name="photos_add_to_album">Add to album</string>
+    <string name="photos_set_destination">Set destination</string>
+    <string name="photos_filter_all">All</string>
+    <string name="photos_filter_backed_up">Backed up</string>
+    <string name="photos_filter_local">Not backed up</string>
+    <string name="photos_filter_videos">Videos</string>
+    <string name="photos_filter_favorites">Favorites</string>
+
+    <!-- Photo Viewer -->
+    <string name="viewer_details">Details</string>
+    <string name="viewer_download">Download copy</string>
+    <string name="viewer_delete_cloud">Delete from cloud</string>
+    <string name="viewer_delete_cloud_title">Delete cloud copy?</string>
+    <string name="viewer_delete_cloud_message">This removes the managed copy from %1$s (%2$s). Your original device photo is never deleted automatically.</string>
+    <string name="viewer_sha256_label">SHA-256 Fingerprint</string>
+    <string name="viewer_destination_label">Single Cloud Destination</string>
+    <string name="viewer_override_label">Destination Override</string>
+    <string name="viewer_automatic_selection">Automatic (Intelligent Engine)</string>
+
+    <!-- Collections Screen -->
+    <string name="collections_title">Collections</string>
+    <string name="collections_favorites">Favorites</string>
+    <string name="collections_videos">Videos</string>
+    <string name="collections_recent">Recently Added</string>
+    <string name="collections_backed_up">Backed Up</string>
+    <string name="collections_drive_files">Google Drive</string>
+    <string name="collections_photos_uploads">Google Photos</string>
+    <string name="collections_albums_header">Albums</string>
+    <string name="collections_new_album">New album</string>
+    <string name="collections_album_name_hint">Album name</string>
+    <string name="collections_photos_picker_title">Import via Google Photos Picker</string>
+    <string name="collections_photos_picker_subtitle">Select existing items securely using Google\'s official Photos Picker API session without broad library permissions.</string>
+    <string name="collections_launch_picker">Open Photos Picker</string>
+
+    <!-- Backup Screen -->
+    <string name="backup_title">Smart Backup</string>
+    <string name="backup_smart_active">Smart Backup Active</string>
+    <string name="backup_smart_paused">Smart Backup Paused</string>
+    <string name="backup_run_now">Back up now</string>
+    <string name="backup_pause_all">Pause all</string>
+    <string name="backup_resume_all">Resume</string>
+    <string name="backup_retry_failed">Retry failed</string>
+    <string name="backup_accounts_header">Connected Accounts</string>
+    <string name="backup_connect_drive">Connect Google Drive</string>
+    <string name="backup_connect_photos">Connect Google Photos</string>
+    <string name="backup_no_accounts">No Google accounts connected yet. Connect one or more Google Drive or Google Photos accounts to enable intelligent multi-cloud backup.</string>
+    <string name="backup_storage_unknown">Capacity not exposed by Google Photos API</string>
+    <string name="backup_queue_header">Upload Queue</string>
+    <string name="backup_queue_empty">No active uploads in queue</string>
+    <string name="backup_history_header">Upload History</string>
+    <string name="backup_history_empty">No uploads recorded yet</string>
+    <string name="backup_distribution_header">Intelligent Distribution Engine</string>
+    <string name="backup_storage_analytics">Storage Analytics</string>
+    <string name="backup_weight_storage">Storage suitability</string>
+    <string name="backup_weight_reliability">Upload reliability</string>
+    <string name="backup_weight_health">Connection health</string>
+    <string name="backup_weight_priority">User priority</string>
+    <string name="backup_wifi_only">Wi-Fi only backup</string>
+    <string name="backup_battery_aware">Battery-aware backup</string>
+    <string name="backup_charging_only">Only while charging</string>
+    <string name="backup_auto_failover">Automatic failover</string>
+    <string name="backup_provider_preference">Provider preference</string>
+    <string name="backup_schedule">Background schedule</string>
+    <string name="backup_reauthorize">Reauthorize</string>
+    <string name="backup_sync_storage">Refresh quota</string>
+    <string name="backup_remove_account">Remove</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_language">Language</string>
+    <string name="profile_language_en">English</string>
+    <string name="profile_language_bn">বাংলা (Bengali)</string>
+    <string name="profile_theme">Appearance</string>
+    <string name="profile_theme_system">System</string>
+    <string name="profile_theme_light">Light</string>
+    <string name="profile_theme_dark">Dark</string>
+    <string name="profile_security">Security &amp; Privacy</string>
+    <string name="profile_keystore_active">Android Keystore AES-256-GCM token encryption active</string>
+    <string name="profile_https_only">HTTPS-only transport &amp; token redaction enabled</string>
+    <string name="profile_no_auto_delete">Local original files are never deleted automatically</string>
+    <string name="profile_permissions">Permissions &amp; OAuth Scope Status</string>
+    <string name="profile_notifications">Upload Notifications</string>
+    <string name="profile_grant_notifications">Enable notifications</string>
+    <string name="profile_advanced">Advanced &amp; Diagnostics</string>
+    <string name="profile_recover_queue">Run WorkManager recovery</string>
+    <string name="profile_clear_history">Clear upload history</string>
+    <string name="profile_about">About PhotoVault</string>
+    <string name="profile_oauth_setup">Google Cloud OAuth Setup Guide</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_create">Create</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_uploads_name">PhotoVault Uploads</string>
+    <string name="notif_channel_uploads_desc">Live progress and completion alerts for cloud backups</string>
+    <string name="notif_uploading_title">Backing up to %1$s</string>
+    <string name="notif_uploading_text">%1$s (%2$d%%)</string>
+</resources>

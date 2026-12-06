@@ -1,0 +1,6 @@
+{
+  "name": "PhotoVault",
+  "description": "Intelligent Multi-Drive and Google Photos Manager with automatic destination selection, SHA-256 duplicate prevention, and automatic failover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">PhotoVault</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_photos">ছবি</string>
+    <string name="nav_collections">সংগ্রহ</string>
+    <string name="nav_backup">ব্যাকআপ</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <!-- Photos Screen -->
+    <string name="photos_search_hint">ছবি, তারিখ, অ্যাকাউন্ট খুঁজুন…</string>
+    <string name="photos_add_media">ছবি ও ভিডিও যোগ করুন</string>
+    <string name="photos_empty_title">আপনার PhotoVault প্রস্তুত</string>
+    <string name="photos_empty_subtitle">অ্যান্ড্রয়েড ফটো পিকার দিয়ে ছবি ও ভিডিও নির্বাচন করুন। SHA-256 ডুপ্লিকেট সুরক্ষাসহ প্রতিটি ফাইল একটি যাচাইকৃত ক্লাউড গন্তব্যে সংরক্ষিত হবে।</string>
+    <string name="photos_empty_action">ছবি ও ভিডিও নির্বাচন করুন</string>
+    <string name="photos_selected_count">%1$dটি নির্বাচিত</string>
+    <string name="photos_backup_selected">নির্বাচিত ব্যাকআপ করুন</string>
+    <string name="photos_add_to_album">অ্যালবামে যোগ করুন</string>
+    <string name="photos_set_destination">গন্তব্য নির্ধারণ করুন</string>
+    <string name="photos_filter_all">সব</string>
+    <string name="photos_filter_backed_up">ব্যাকআপ সম্পন্ন</string>
+    <string name="photos_filter_local">ব্যাকআপ বাকি</string>
+    <string name="photos_filter_videos">ভিডিও</string>
+    <string name="photos_filter_favorites">প্রিয়</string>
+
+    <!-- Photo Viewer -->
+    <string name="viewer_details">বিস্তারিত</string>
+    <string name="viewer_download">কপি ডাউনলোড করুন</string>
+    <string name="viewer_delete_cloud">ক্লাউড থেকে মুছুন</string>
+    <string name="viewer_delete_cloud_title">ক্লাউড কপি মুছে ফেলবেন?</string>
+    <string name="viewer_delete_cloud_message">এটি %1$s (%2$s) থেকে পরিচালিত কপি মুছে ফেলবে। আপনার ডিভাইসের মূল ফাইল কখনো স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে না।</string>
+    <string name="viewer_sha256_label">SHA-256 ফিঙ্গারপ্রিন্ট</string>
+    <string name="viewer_destination_label">একক ক্লাউড গন্তব্য</string>
+    <string name="viewer_override_label">ম্যানুয়াল গন্তব্য পরিবর্তন</string>
+    <string name="viewer_automatic_selection">স্বয়ংক্রিয় (বুদ্ধিমান ইঞ্জিন)</string>
+
+    <!-- Collections Screen -->
+    <string name="collections_title">সংগ্রহ</string>
+    <string name="collections_favorites">প্রিয়</string>
+    <string name="collections_videos">ভিডিও</string>
+    <string name="collections_recent">সাম্প্রতিক</string>
+    <string name="collections_backed_up">ব্যাকআপ সম্পন্ন</string>
+    <string name="collections_drive_files">গুগল ড্রাইভ</string>
+    <string name="collections_photos_uploads">গুগল ফটোজ</string>
+    <string name="collections_albums_header">অ্যালবামসমূহ</string>
+    <string name="collections_new_album">নতুন অ্যালবাম</string>
+    <string name="collections_album_name_hint">অ্যালবামের নাম</string>
+    <string name="collections_photos_picker_title">গুগল ফটোজ পিকার দিয়ে আমদানি</string>
+    <string name="collections_photos_picker_subtitle">অফিশিয়াল Photos Picker API সেশন ব্যবহার করে নিরাপদে বিদ্যমান ফটোজ নির্বাচন করুন।</string>
+    <string name="collections_launch_picker">ফটোজ পিকার খুলুন</string>
+
+    <!-- Backup Screen -->
+    <string name="backup_title">স্মার্ট ব্যাকআপ</string>
+    <string name="backup_smart_active">স্মার্ট ব্যাকআপ সক্রিয়</string>
+    <string name="backup_smart_paused">স্মার্ট ব্যাকআপ বিরত</string>
+    <string name="backup_run_now">এখনই ব্যাকআপ করুন</string>
+    <string name="backup_pause_all">সব বিরতি দিন</string>
+    <string name="backup_resume_all">পুনরায় শুরু</string>
+    <string name="backup_retry_failed">ব্যর্থ পুনরায় চেষ্টা</string>
+    <string name="backup_accounts_header">সংযুক্ত অ্যাকাউন্টসমূহ</string>
+    <string name="backup_connect_drive">গুগল ড্রাইভ সংযুক্ত করুন</string>
+    <string name="backup_connect_photos">গুগল ফটোজ সংযুক্ত করুন</string>
+    <string name="backup_no_accounts">এখনো কোনো গুগল অ্যাকাউন্ট সংযুক্ত নয়। বুদ্ধিমান মাল্টি-ক্লাউড ব্যাকআপ চালু করতে এক বা একাধিক গুগল ড্রাইভ বা গুগল ফটোজ অ্যাকাউন্ট সংযুক্ত করুন।</string>
+    <string name="backup_storage_unknown">গুগল ফটোজ API স্টোরেজ ক্ষমতা প্রকাশ করে না</string>
+    <string name="backup_queue_header">আপলোড কিউ</string>
+    <string name="backup_queue_empty">কিউতে কোনো সক্রিয় আপলোড নেই</string>
+    <string name="backup_history_header">আপলোডের ইতিহাস</string>
+    <string name="backup_history_empty">এখনো কোনো আপলোড রেকর্ড নেই</string>
+    <string name="backup_distribution_header">বুদ্ধিমান ডিস্ট্রিবিউশন ইঞ্জিন</string>
+    <string name="backup_storage_analytics">স্টোরেজ বিশ্লেষণ</string>
+    <string name="backup_weight_storage">স্টোরেজ উপযুক্ততা</string>
+    <string name="backup_weight_reliability">আপলোড নির্ভরযোগ্যতা</string>
+    <string name="backup_weight_health">সংযোগের স্বাস্থ্য</string>
+    <string name="backup_weight_priority">ব্যবহারকারীর অগ্রাধিকার</string>
+    <string name="backup_wifi_only">শুধুমাত্র ওয়াই-ফাই ব্যাকআপ</string>
+    <string name="backup_battery_aware">ব্যাটারি-সচেতন ব্যাকআপ</string>
+    <string name="backup_charging_only">শুধুমাত্র চার্জ করার সময়</string>
+    <string name="backup_auto_failover">স্বয়ংক্রিয় ফেইলওভার</string>
+    <string name="backup_provider_preference">প্রোভাইডার পছন্দ</string>
+    <string name="backup_schedule">ব্যাকগ্রাউন্ড সময়সূচী</string>
+    <string name="backup_reauthorize">পুনরায় অনুমোদন</string>
+    <string name="backup_sync_storage">স্টোরেজ রিফ্রেশ</string>
+    <string name="backup_remove_account">সরান</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">প্রোফাইল ও সেটিংস</string>
+    <string name="profile_language">ভাষা</string>
+    <string name="profile_language_en">English</string>
+    <string name="profile_language_bn">বাংলা (Bengali)</string>
+    <string name="profile_theme">থিম</string>
+    <string name="profile_theme_system">সিস্টেম</string>
+    <string name="profile_theme_light">লাইট</string>
+    <string name="profile_theme_dark">ডার্ক</string>
+    <string name="profile_security">নিরাপত্তা ও গোপনীয়তা</string>
+    <string name="profile_keystore_active">অ্যান্ড্রয়েড কীস্টোর AES-256-GCM টোকেন এনক্রিপশন সক্রিয়</string>
+    <string name="profile_https_only">শুধুমাত্র HTTPS ও লগ থেকে টোকেন গোপন রাখা সক্রিয়</string>
+    <string name="profile_no_auto_delete">ডিভাইসের মূল ফাইল কখনো স্বয়ংক্রিয়ভাবে মুছে ফেলা হয় না</string>
+    <string name="profile_permissions">অনুমতি ও OAuth স্কোপ অবস্থা</string>
+    <string name="profile_notifications">আপলোড নোটিফিকেশন</string>
+    <string name="profile_grant_notifications">নোটিফিকেশন চালু করুন</string>
+    <string name="profile_advanced">উন্নত সেটিংস ও ডায়াগনস্টিকস</string>
+    <string name="profile_recover_queue">WorkManager রিকভারি চালান</string>
+    <string name="profile_clear_history">আপলোড ইতিহাস মুছুন</string>
+    <string name="profile_about">PhotoVault সম্পর্কে</string>
+    <string name="profile_oauth_setup">গুগল ক্লাউড OAuth সেটআপ গাইড</string>
+
+    <!-- Common -->
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_create">তৈরি করুন</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_retry">পুনরায় চেষ্টা</string>
+    <string name="action_pause">বিরতি</string>
+    <string name="action_resume">চালু করুন</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <string name="action_delete">মুছুন</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_uploads_name">PhotoVault আপলোড</string>
+    <string name="notif_channel_uploads_desc">ক্লাউড ব্যাকআপের লাইভ অগ্রগতি ও সম্পন্ন বার্তা</string>
+    <string name="notif_uploading_title">%1$s-এ ব্যাকআপ চলছে</string>
+    <string name="notif_uploading_text">%1$s (%2$d%%)</string>
+</resources>
